@@ -1,0 +1,64 @@
+/* Main container for the page with a light background color */
+.page-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f4f7f6; /* This sets the background for the page area */
+    border-radius: 12px;
+}
+
+/* The white card holding the form */
+.details-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 25px 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* New styles for the form */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* The main action button for the form */
+.book-now-button {
+    width: 100%;
+    background: linear-gradient(90deg, #06b6d4 0%, #6366f1 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.book-now-button:hover {
+    opacity: 0.9;
+}
